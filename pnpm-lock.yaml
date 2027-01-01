@@ -37,7 +37,7 @@ importers:
     devDependencies:
       '@antfu/eslint-config':
         specifier: 5.4.1
-        version: 5.4.1(eslint-plugin-svelte@3.24.1(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(eslint@9.39.5(jiti@2.6.1))(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(typescript@5.9.3)
+        version: 5.4.1(eslint-plugin-svelte@3.26.0(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(eslint@9.39.5(jiti@2.6.1))(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(typescript@5.9.3)
       '@iconify-json/lucide':
         specifier: 1.2.171
         version: 1.2.171
@@ -81,8 +81,8 @@ importers:
         specifier: 9.39.5
         version: 9.39.5(jiti@2.6.1)
       eslint-plugin-svelte:
-        specifier: 3.24.1
-        version: 3.24.1(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0))
+        specifier: 3.26.0
+        version: 3.26.0(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0))
       lint-staged:
         specifier: 16.4.0
         version: 16.4.0
@@ -1035,15 +1035,6 @@ packages:
     peerDependencies:
       rollup: ^1.20.0||^2.0.0
 
-  '@rollup/pluginutils@5.1.4':
-    resolution: {integrity: sha512-USm05zrsFxYLPdWWq+K3STlWiT/3ELn3RcV5hJMghpeAIhxfsUIg6mt12CBJBInWMV4VneoV7SfGv8xIwo2qNQ==}
-    engines: {node: '>=14.0.0'}
-    peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
-    peerDependenciesMeta:
-      rollup:
-        optional: true
-
   '@rollup/pluginutils@5.6.1':
     resolution: {integrity: sha512-UlITTvTz384lAedpWucinI8jncqZ8tTf4CqupMVwu5NAoLYkugx4qQuw6WhST2gYKjg5UKiklmg32imWF2bX8Q==}
     engines: {node: '>=14.0.0'}
@@ -1737,8 +1728,8 @@ packages:
     peerDependencies:
       eslint: '>=8.44.0'
 
-  eslint-plugin-svelte@3.24.1:
-    resolution: {integrity: sha512-XYzp318u8UkDH4ZdRkdSomOYnwMTeJP2Zw9u6DuBj3mViFZD8zS+mhfTYq34plm3SH9eF7ZaiYJfQYq2xMhPHg==}
+  eslint-plugin-svelte@3.26.0:
+    resolution: {integrity: sha512-6qftJH6E776MA80Dqkbxcbg1nE8mn/YqIzEJhM+204NxgQe3sVKSwghCUczLcDM8BMBlX0XNnq6tNFLd5KX8mA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.1 || ^9.0.0 || ^10.0.0
@@ -2990,7 +2981,7 @@ snapshots:
       '@jridgewell/gen-mapping': 0.3.8
       '@jridgewell/trace-mapping': 0.3.25
 
-  '@antfu/eslint-config@5.4.1(eslint-plugin-svelte@3.24.1(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(eslint@9.39.5(jiti@2.6.1))(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(typescript@5.9.3)':
+  '@antfu/eslint-config@5.4.1(eslint-plugin-svelte@3.26.0(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(eslint@9.39.5(jiti@2.6.1))(svelte-eslint-parser@1.13.0(svelte@5.64.0(@typescript-eslint/types@8.45.0)))(typescript@5.9.3)':
     dependencies:
       '@antfu/install-pkg': 1.1.0
       '@clack/prompts': 0.11.0
@@ -3019,7 +3010,7 @@ snapshots:
       parse-gitignore: 2.0.0
       vue-eslint-parser: 10.2.0(eslint@9.39.5(jiti@2.6.1))
     optionalDependencies:
-      eslint-plugin-svelte: 3.24.1(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0))
+      eslint-plugin-svelte: 3.26.0(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0))
       svelte-eslint-parser: 1.13.0(svelte@5.64.0(@typescript-eslint/types@8.45.0))
     transitivePeerDependencies:
       - supports-color
@@ -3952,7 +3943,7 @@ snapshots:
 
   '@rollup/plugin-node-resolve@15.3.1(rollup@2.79.2)':
     dependencies:
-      '@rollup/pluginutils': 5.1.4(rollup@2.79.2)
+      '@rollup/pluginutils': 5.6.1(rollup@2.79.2)
       '@types/resolve': 1.20.2
       deepmerge: 4.3.1
       is-module: 1.0.0
@@ -3979,14 +3970,6 @@ snapshots:
       '@types/estree': 0.0.39
       estree-walker: 1.0.1
       picomatch: 2.3.1
-      rollup: 2.79.2
-
-  '@rollup/pluginutils@5.1.4(rollup@2.79.2)':
-    dependencies:
-      '@types/estree': 1.0.10
-      estree-walker: 2.0.2
-      picomatch: 4.0.4
-    optionalDependencies:
       rollup: 2.79.2
 
   '@rollup/pluginutils@5.6.1(rollup@2.79.2)':
@@ -4727,7 +4710,7 @@ snapshots:
       regexp-ast-analysis: 0.7.1
       scslre: 0.3.0
 
-  eslint-plugin-svelte@3.24.1(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0)):
+  eslint-plugin-svelte@3.26.0(eslint@9.39.5(jiti@2.6.1))(svelte@5.64.0(@typescript-eslint/types@8.45.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.9.0(eslint@9.39.5(jiti@2.6.1))
       '@jridgewell/sourcemap-codec': 1.6.0
